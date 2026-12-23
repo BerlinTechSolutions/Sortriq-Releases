@@ -10,13 +10,25 @@ To hear when the first build is available, choose <b>Watch → Custom → Releas
 
 <p align="center"><a href="#tour">Screenshots</a> · <a href="#install">Installation</a> · <a href="#faq">FAQ</a> · <a href="PRIVACY.md">Privacy</a> · <a href="TERMS.md">Terms</a> · <a href="#support">Support</a></p>
 
+<a id="tour"></a>
 ## Where did the space go?
 
-Start with **All drives** for an overview, then open **Storage Map** on the drive that’s filling up. Larger blocks represent larger folders. Open a block to see what’s inside before deciding what to keep.
+The **Dashboard** shows how much space is free and which file categories take up the most room. Select a category to inspect the files behind the total.
+
+[![Sortriq Dashboard with a drive usage dial, cleanup tools and file categories](assets/dashboard.png)](assets/dashboard.png)
+
+### Check every drive or refresh one
+
+| [![All drives showing free space on Windows, Projects and Media](assets/all-drives.png)](assets/all-drives.png) | [![Quick rescan in progress with files checked, reused and staged, plus Pause and Cancel controls](assets/quick-scan.png)](assets/quick-scan.png) |
+| --- | --- |
+| **All drives** · Compare free space across connected volumes. Open one drive or select **Scan all drives**. | **Quick rescan** · Refresh a drive’s index and follow the progress. Pause to resume later in the session or cancel to keep the previous index. |
+
+### Explore folders by size
+
+Open **Storage Map** on the drive that’s filling up. Larger blocks represent larger folders. Open a block to see what’s inside before deciding what to keep.
 
 [![Storage Map showing example folders by size, with Videos and Photos taking the most space](assets/map.png)](assets/map.png)
 
-<a id="tour"></a>
 ## A closer look
 
 | [![File search across indexed drives](assets/search.png)](assets/search.png) | [![Storage history and low-space alerts](assets/history.png)](assets/history.png) |
