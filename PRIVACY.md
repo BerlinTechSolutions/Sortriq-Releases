@@ -1,8 +1,6 @@
-# Sortriq Privacy Policy
+# Sortriq privacy policy
 
-Updated 22 December 2026 · [Back to Sortriq](README.md)
-
-> Keep a tested backup on a separate drive. Vault moves bypass the Recycle Bin. Undo and recovery can fail.
+Updated 25 December 2026 · [Back to Sortriq](README.md)
 
 ## File search, protection and scan comparisons
 
@@ -26,7 +24,7 @@ Use Settings to exclude folders from drive scans, then rebuild affected drives. 
 
 ## Private Vault and device access
 
-Vault contents are encrypted in the two locations you choose. Protect your Windows account, password and recovery key. Passwordless access relies on Windows account protection. Optional offline recovery stores an encrypted recovery record in both copies. No email is sent. Anyone using the enrolled Windows account who knows your registered address can reset the password. Old backups retain their earlier access settings. Keep a separate recovery key in case you lose the Windows profile. Anyone with access to an unlocked session may see sensitive information. File names or original paths may remain in earlier indexes, Windows history, thumbnails, backups or sync services. Restoring creates a readable copy. Removing an original is not secure erasure.
+Vault contents are encrypted in the two locations you choose. Protect your Windows account, password and recovery key. Passwordless access relies on Windows account protection. Optional offline recovery stores an encrypted recovery record in both copies. No email is sent. Anyone using the enrolled Windows account who knows your registered address can reset the password. Old backups retain their earlier access settings. Keep a separate recovery key in case you lose the Windows profile. Anyone with access to an unlocked session may see sensitive information. File names or original paths may remain in earlier indexes, Windows history, thumbnails, backups or sync services. Restoring creates a readable copy. Imported originals remain readable at their original locations.
 
 ## Sharing and external services
 
@@ -40,6 +38,4 @@ The UPI QR image is bundled with Sortriq. Your payment app, bank or Buy Me a Cof
 
 Where applicable, you may request access, correction, deletion or restriction of information held by the developer, withdraw consent or raise a complaint with the relevant authority. We may need to verify your identity. We cannot remotely access or erase your local files. Children should use Sortriq with a parent or guardian. We do not knowingly solicit personal data from children. Revised notices will appear here with an updated date.
 
-## Contact the Sortriq developer
-
-[Email support](mailto:mrberlinofficial44@gmail.com) with your version and a brief description. Do not send passwords, recovery keys, PINs or private files.
+Contact Berlin Tech Solutions at mrberlinofficial44@gmail.com. Do not send passwords, recovery keys, PINs or private files.
