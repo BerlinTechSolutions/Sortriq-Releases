@@ -5,8 +5,7 @@ Free to use · No ads · No Sortriq account required</p>
 
 <p align="center"><a href="https://github.com/BerlinTechSolutions/Sortriq-Releases/releases"><img src="assets/windows.svg" width="292" alt="View Windows releases"></a></p>
 
-<p align="center"><strong>Private testing · No public installer yet</strong><br>
-To hear when the first build is available, choose <b>Watch → Custom → Releases</b> on GitHub.</p>
+<p align="center"><a href="https://apps.microsoft.com/detail/9p52s10kh06g">Get Sortriq on Microsoft Store</a> · <a href="https://github.com/BerlinTechSolutions/Sortriq-Releases/releases/tag/v1.0.0">GitHub release 1.0.0</a></p>
 
 <p align="center"><a href="#tour">Screenshots</a> · <a href="#install">Installation</a> · <a href="#faq">FAQ</a> · <a href="PRIVACY.md">Privacy</a> · <a href="TERMS.md">Terms</a> · <a href="#support">Support</a></p>
 
@@ -17,29 +16,25 @@ The **Dashboard** shows how much space is free and which file categories take up
 
 [![Sortriq Dashboard with a drive usage dial, cleanup tools and file categories](assets/dashboard.png)](assets/dashboard.png)
 
-### Check every drive or refresh one
+### Private Vault
 
-| [![All drives showing free space on Windows, Projects and Media](assets/all-drives.png)](assets/all-drives.png) | [![Quick rescan in progress with files checked, reused and staged, plus Pause and Cancel controls](assets/quick-scan.png)](assets/quick-scan.png) |
-| --- | --- |
-| **All drives** · Compare free space across connected volumes. Open one drive or select **Scan all drives**. | **Quick rescan** · Refresh a drive’s index and follow the progress. Pause to resume later in the session or cancel to keep the previous index. |
+[![Private Vault unlock screen with password and recovery key options](assets/private-vault.png)](assets/private-vault.png)
 
-### Explore folders by size
+Sortriq creates two encrypted copies in folders you choose. The original files remain readable in their current locations.
 
-Open **Storage Map** on the drive that’s filling up. Larger blocks represent larger folders. Open a block to see what’s inside before deciding what to keep.
+### All drives
 
-[![Storage Map showing example folders by size, with Videos and Photos taking the most space](assets/map.png)](assets/map.png)
+[![All drives showing four volumes and a low-space alert](assets/all-drives.png)](assets/all-drives.png)
 
-## A closer look
+Compare free space across connected drives and see which volume needs attention.
 
-| [![File search across indexed drives](assets/search.png)](assets/search.png) | [![Storage history and low-space alerts](assets/history.png)](assets/history.png) |
-| --- | --- |
-| **Find a file** · Press **Ctrl+F** and enter part of a name or path. Reconnect an offline drive to open its files. | **Track changes** · Check free space over time and set an alert before a drive fills up. |
+### Smart Organization
 
-[![Private Vault showing three selected demo documents and restore options](assets/selection.png)](assets/selection.png)
+[![Smart Organization filtered to images with file sizes and modification dates](assets/smart-organization.png)](assets/smart-organization.png)
 
-**Private Vault** · Drag to select several files and restore them together. Press **L** outside a text field to lock the vault and return to Dashboard. **Ctrl+L** locks it in place.
+Filter by category, age or size, then preview the destination folders before moving files.
 
-*Select any screenshot for the full image. Screens use sample data. Layouts may vary by build.*
+*Select a screenshot to see it at full size.*
 
 | Task | Tools to try |
 | --- | --- |
@@ -50,14 +45,14 @@ Open **Storage Map** on the drive that’s filling up. Larger blocks represent l
 | Protect important folders | Add protected paths, check scan exclusions and keep independent backups. |
 
 > [!WARNING]
-> Back up important files first. Moving originals into Private Vault bypasses the Windows Recycle Bin after both encrypted copies verify. Save the recovery key separately. Two folders on one drive cannot protect against failure of that drive.
+> Back up important files first. Save the recovery key separately. Two folders on one drive cannot protect against failure of that drive.
 
 <a id="install"></a>
 ## Windows installation
 
 **Requirements** · Windows 10 or 11 on an x64 PC, Microsoft Edge WebView2 Runtime and space for a local index. Private Vault needs room for two encrypted copies, preferably on separate physical drives.
 
-Once a public release is available:
+Install from [Microsoft Store](https://apps.microsoft.com/detail/9p52s10kh06g) or follow these steps for GitHub.
 
 1. Open [official Windows releases](https://github.com/BerlinTechSolutions/Sortriq-Releases/releases). Read the release notes and download the x64 setup **.exe** and its matching **.sha256** file. GitHub’s automatic ZIP and tar archives contain this page’s materials.
 2. In PowerShell, type `Get-FileHash -Algorithm SHA256 ` followed by the quoted path to the installer. Compare the result with the checksum. Stop if they differ. A matching checksum alone cannot verify the publisher.
@@ -68,9 +63,10 @@ Once a public release is available:
 
 | Version | Availability | Highlights |
 | --- | --- | --- |
+| 1.0.0 | Microsoft Store and GitHub | First public release for Windows x64 |
 | 0.1.9 | Private test build | File search under Explore, vault lock shortcut and updated English guide |
 
-[Release history](https://github.com/BerlinTechSolutions/Sortriq-Releases/releases) is the official channel for installers and update instructions. Version 0.1.9 requires a manual upgrade. Automatic installation is still in development.
+[Release history](https://github.com/BerlinTechSolutions/Sortriq-Releases/releases) is the official channel for installers and update instructions. Version 0.1.9 requires a manual upgrade. The Store edition receives updates through Microsoft Store.
 
 <a id="faq"></a>
 ## Frequently asked questions
